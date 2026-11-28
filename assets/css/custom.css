@@ -1,0 +1,225 @@
+/* Custom Enhancements for Pavan Swaroop's Portfolio */
+
+/* Hero Name Clamp */
+.hero-content h2.hero-name {
+    font-size: clamp(55px, 11vw, 160px);
+    line-height: 0.95;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.hero-subtitle {
+    font-size: 16px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #38bdf8;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Hero Social Icons */
+.hero-social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    justify-content: flex-start;
+}
+
+.hero-social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    font-size: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: all 0.3s ease;
+}
+
+.hero-social-links a:hover {
+    background: #38bdf8;
+    color: #000;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(56, 189, 248, 0.3);
+}
+
+/* Marquee / Tech Scroller */
+.tech-scroller-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 10px 22px;
+    border-radius: 50px;
+    margin: 0 10px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.tech-scroller-item:hover {
+    background: rgba(56, 189, 248, 0.15);
+    border-color: #38bdf8;
+    transform: scale(1.05);
+}
+
+.tech-scroller-item img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* Project Cards */
+.blog-post-img img {
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    transition: transform 0.4s ease;
+}
+
+.blog-post-box:hover .blog-post-img img {
+    transform: scale(1.02);
+}
+
+.project-tech-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0 20px;
+}
+
+.project-tech-pill {
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    font-weight: 500;
+}
+
+.project-links-group {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.theme-btn.theme-btn-secondary {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+.theme-btn.theme-btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #38bdf8;
+    border-color: #38bdf8;
+}
+
+/* LeetCode Special Card */
+.leetcode-feature-card {
+    background: linear-gradient(135deg, rgba(28, 28, 32, 0.95), rgba(18, 18, 20, 0.95));
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    border-radius: 20px;
+    padding: 35px;
+    margin: 40px 0;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+.leetcode-feature-card::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(245, 158, 11, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* Tech Grid in About Page */
+.tech-grid-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.tech-grid-card:hover {
+    background: rgba(56, 189, 248, 0.08);
+    border-color: rgba(56, 189, 248, 0.4);
+    transform: translateY(-5px);
+}
+
+.tech-grid-card img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 14px;
+    object-fit: contain;
+}
+
+.tech-grid-card h5 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.tech-grid-card span {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* Testimonial / Experience Card Tweaks */
+.testimonial-item {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.testimonial-item:hover {
+    border-color: rgba(56, 189, 248, 0.3);
+    background: rgba(56, 189, 248, 0.03);
+    transform: translateY(-4px);
+}
+
+.testi-tag {
+    display: inline-block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #38bdf8;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+/* Responsive tweaks */
+@media (max-width: 991px) {
+    .hero-content h2.hero-name {
+        font-size: 70px;
+    }
+    .hero-image img {
+        margin-top: 20px;
+        width: 280px;
+    }
+    .hero-social-links {
+        justify-content: center;
+    }
+}

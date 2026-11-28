@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- META -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pavan Swaroop Sunkara - Software Engineer, Java & Full-Stack Developer, LeetCode Problem Solver">
+    <meta name="keywords" content="Pavan Swaroop, Sunkara, Portfolio, Software Engineer, Java, Spring Boot, React, LeetCode, MySQL, Full Stack">
+    <meta name="author" content="Pavan Swaroop Sunkara">
+    <!-- PAGE TITLE -->
+    <title>Pavan Swaroop Sunkara | Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+    <link rel="alternate icon" type="image/x-icon" href="assets/images/favicon.png">
+    <!-- ALL GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- BOOTSTRAP CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <!-- FONT AWESOME CSS -->
+    <link rel="stylesheet" href="assets/css/font-awesome-pro.css" />
+    <!-- REMIXICON CSS -->
+    <link rel="stylesheet" href="assets/fonts/remixicon.css" />
+    <!-- MAGNIFIC CSS -->
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <!-- NICE SELECT CSS -->
+    <link rel="stylesheet" href="assets/css/nice-select.min.css" />
+    <!-- ANIMATE CSS -->
+    <link rel="stylesheet" href="assets/css/animate.min.css" />
+    <!-- MOBILE MENU CSS -->
+    <link rel="stylesheet" href="assets/css/mobilemenu.css" />
+    <!-- SLICK CSS -->
+    <link rel="stylesheet" href="assets/css/slick.min.css" />
+    <!-- SPACING CSS -->
+    <link rel="stylesheet" href="assets/css/spacing.css" />
+    <!-- MAIN STYLE CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- RESPONSIVE CSS -->
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <!-- CUSTOM ENHANCEMENTS CSS -->
+    <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+
+<body>
+    <!-- START PRELOADER AREA-->
+    <div class="preloader">
+        <svg viewbox="0 0 1000 1000" preserveaspectratio="none">
+            <path id="preloaderSvg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+        </svg>
+        <div class="preloader-heading">
+            <div class="load-text">
+                <span>P</span>
+                <span>A</span>
+                <span>V</span>
+                <span>A</span>
+                <span>N</span>
+            </div>
+        </div>
+    </div>
+    <!-- END PRELOADER AREA -->
+
+    <!-- START SCROLL UP DESIGN AREA -->
+    <div class="progress-wrap cursor-pointer">
+        <i class="ri-arrow-up-s-line"></i>
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+    <!-- / END SCROLL UP DESIGN AREA -->
+
+    <!-- START MAGIC CURSOR AND BALL AREA-->
+    <div id="magic-cursor">
+        <div id="ball"></div>
+    </div>
+    <!-- / END MAGIC CURSOR AND BALL AREA-->
+
+    <!-- START MENU DESIGN AREA-->
+    <header class="main-header">
+        <div class="header-upper">
+            <div class="container">
+                <div class="header-inner">
+                    <div class="row align-items-center">
+                        <div class="col-xl-3 col-lg-3 col-md-6 col-6 col-sm-4">
+                            <div class="logo-area">
+                                <div class="logo">
+                                    <a href="index.html">
+                                        <img src="assets/images/logo.svg" alt="Pavan Swaroop" style="height: 48px; width: auto;">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-9 col-lg-9 col-md-6 col-6 col-sm-8">
+                            <div class="main-menu">
+                                <nav id="mobile-menu">
+                                    <ul>
+                                        <li class="d-none d-xl-inline-block text-muted" style="font-size: 13px; letter-spacing: 0.5px;">Turning Complex Algorithms into Scalable Systems</li>
+                                        <li><a href="#home" class="linkstyle">Home</a></li>
+                                        <li><a href="#about" class="linkstyle">About</a></li>
+                                        <li><a href="#services" class="linkstyle">Services</a></li>
+                                        <li><a href="#projects" class="linkstyle">Projects</a></li>
+                                        <li><a href="#experience" class="linkstyle">Experience</a></li>
+                                        <li><a href="#contact" class="linkstyle">Contact</a></li>
+                                        <li><a href="about.html" class="linkstyle" style="color: #38bdf8;">Resume &amp; Bio</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                            <div class="side-menu-icon d-lg-none text-end">
+                                <a href="javascript:void(0)" class="info-toggle-btn f-right sidebar-toggle-btn"><i class="fal fa-bars"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- // END MENU DESIGN AREA-->
+
+    <!-- START MOBILE MENU DESIGN AREA-->
+    <div class="sidebar__area">
+        <div class="sidebar__wrapper">
+            <div class="sidebar__close">
+                <button class="sidebar__close-btn" id="sidebar__close-btn">
+                    <i class="fal fa-times"></i>
+                </button>
+            </div>
+            <div class="sidebar__content mt-50 mb-20">
+                <div class="mobile-menu fix"></div>
+                <div class="sidebar__contact mt-40">
+                    <p style="color: #94a3b8; font-size: 14px;">spavanswaroop@gmail.com</p>
+                    <p style="color: #94a3b8; font-size: 14px;">+91 9347356252</p>
+                    <div class="about-social mt-20">
+                        <ul>
+                            <li><a href="https://github.com/spavanswaroop" target="_blank" rel="noopener"><i class="ri-github-line"></i></a></li>
+                            <li><a href="https://leetcode.com/u/IRnb0OudWo/" target="_blank" rel="noopener"><i class="ri-code-s-slash-line"></i></a></li>
+                            <li><a href="mailto:spavanswaroop@gmail.com"><i class="ri-mail-line"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="body-overlay"></div>
+    <!-- // END MOBILE MENU DESIGN AREA-->
+
+    <!-- START HEADER / HERO DESIGN AREA -->
+    <section id="home" class="main-hero-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="hero-content wow fadeInUp text-center delay-0-2s">
+                        <div class="hero-subtitle">Software Engineer &amp; Problem Solver</div>
+                        <h2 class="hero-name">PAVAN SWAROOP</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <!-- Left Column: Highlights & Stats -->
+                <div class="col-lg-3 pt-30 order-2 order-lg-1">
+                    <div class="hero-content wow fadeInUp delay-0-2s">
+                        <div class="clienti-reviews">
+                            <div class="reviews">150+ <span>LeetCode Solved</span>
+                                <p>Deep algorithmic problem-solving in Java with mastery of Big-O time &amp; space complexity.</p>
+                            </div>
+                        </div>
+                        <div class="clienti-reviews mt-30">
+                            <div class="reviews">500+ <span>Faculty Impacted</span>
+                                <p>Engineered full-stack university Leave Management System with optimized MySQL.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Center Column: User Portrait Image -->
+                <div class="col-lg-6 order-1 order-lg-2">
+                    <div class="hero-image wow zoomIn delay-0-3s">
+                        <img src="assets/images/about/me.jpg" alt="Pavan Swaroop Sunkara" class="img-fluid" style="object-fit: cover; aspect-ratio: 4/5;">
+                    </div>
+                </div>
+
+                <!-- Right Column: Brief Bio & Actions -->
+                <div class="col-lg-3 pt-30 order-3 order-lg-3">
+                    <div class="hero-content wow fadeInUp delay-0-4s">
+                        <p>Hi, I’m <strong>Pavan Swaroop Sunkara</strong>, an Information Technology undergraduate dedicated to building resilient database-driven web platforms, microservices, and solving algorithmic challenges.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-20">
+                            <a class="theme-btn" href="assets/resume.pdf" download="Pavan_Swaroop_Resume.pdf">
+                                RESUME <i class="ri-download-2-line"></i>
+                            </a>
+                            <a class="theme-btn theme-btn-secondary" href="#projects">
+                                WORK <i class="ri-arrow-right-line"></i>
+                            </a>
+                        </div>
+                        <div class="hero-social-links">
+                            <a href="https://github.com/spavanswaroop" target="_blank" rel="noopener" title="GitHub Profile">
+                                <i class="ri-github-line"></i>
+                            </a>
+                            <a href="https://leetcode.com/u/IRnb0OudWo/" target="_blank" rel="noopener" title="LeetCode Profile">
+                                <i class="ri-code-s-slash-line"></i>
+                            </a>
+                            <a href="mailto:spavanswaroop@gmail.com" title="Send Email">
+                                <i class="ri-mail-line"></i>
+                            </a>
+                            <a href="tel:+919347356252" title="Call Phone">
+                                <i class="ri-phone-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- / END HEADER / HERO DESIGN AREA -->
+
+    <!-- START TECH MARQUEE DESIGN AREA -->
+    <div class="company-design-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2>Technologies &amp; Tools I Work With</h2>
+                    <div class="company-list">
+                        <div class="scroller" data-direction="left" data-speed="slow">
+                            <div class="scroller__inner">
+                                <div class="tech-scroller-item"><img src="assets/images/tech/java.svg" alt="Java"> Java (Core &amp; OOP)</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/spring.svg" alt="Spring Boot"> Spring Boot</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/react.svg" alt="React"> React.js</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/mysql.svg" alt="MySQL"> MySQL &amp; DBMS</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/python.svg" alt="Python"> Python (Pandas/NumPy)</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/fastapi.svg" alt="FastAPI"> FastAPI</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/leetcode.png" alt="LeetCode"> 150+ LeetCode DSA</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/git.svg" alt="Git"> Git &amp; GitHub</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/postman.svg" alt="Postman"> REST APIs &amp; Postman</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/php.svg" alt="PHP"> PHP</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/javascript.svg" alt="JavaScript"> JavaScript</div>
+                                <div class="tech-scroller-item"><img src="assets/images/tech/c.svg" alt="C"> C Programming</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- // END TECH MARQUEE DESIGN AREA -->
+
+    <!-- START ABOUT DESIGN AREA -->
+    <section id="about" class="about-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-sm-3">
+                    <h2 class="about-pre-title">About Me</h2>
+                </div>
+                <div class="col-lg-9 col-sm-9">
+                    <div class="about-content-part wow fadeInUp delay-0-2s">
+                        <p>
+                            I’m <strong>Pavan Swaroop Sunkara</strong>, an Information Technology undergraduate at <strong>Vignan’s Foundation for Science, Technology and Research</strong> (CGPA: 8.37). With robust foundations in Java, Object-Oriented Programming, and Data Structures &amp; Algorithms, I specialize in engineering database-driven web applications and scalable microservices.
+                        </p>
+                        <p class="mt-15">
+                            My hands-on experience spans building 3-tier microservices platforms with React, Spring Boot, and FastAPI, developing data-quality validation pipelines in Python, optimizing relational MySQL queries for 500+ users, and consistently solving algorithmic challenges on LeetCode. I am eager to contribute to collaborative engineering teams, deliver high-quality software, and continually master modern software architecture.
+                        </p>
+                    </div>
+                    <!-- START COUNTER DESIGN AREA -->
+                    <div class="hero-counter-area d-flex justify-content-between wow fadeInUp delay-0-4s mt-30">
+                        <div class="counter-item counter-text-wrap">
+                            <span class="count-text plus" data-speed="2500" data-stop="150">0</span>
+                            <span class="counter-title">LeetCode DSA Solved</span>
+                        </div>
+                        <div class="counter-item counter-text-wrap">
+                            <span class="count-text percent" data-speed="2500" data-stop="84">0</span>
+                            <span class="counter-title">B.Tech CGPA (8.37)</span>
+                        </div>
+                        <div class="counter-item counter-text-wrap">
+                            <span class="count-text plus" data-speed="2500" data-stop="500">0</span>
+                            <span class="counter-title">Faculty Users Served</span>
+                        </div>
+                        <div class="counter-item counter-text-wrap">
+                            <span class="count-text plus" data-speed="2500" data-stop="2">0</span>
+                            <span class="counter-title">Full-Stack Platforms</span>
+                        </div>
+                    </div>
+                    <!-- / END COUNTER DESIGN AREA -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- / END ABOUT DESIGN AREA -->
+
+    <!-- START SERVICES / CORE COMPETENCIES DESIGN AREA -->
+    <section id="services" class="services-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 col-lg-12">
+                    <div class="section-title section-black-title wow fadeInUp delay-0-2s">
+                        <h2>Core Competencies</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <!-- SINGLE SERVICE -->
+                <div class="col-lg-8 col-md-7">
+                    <div class="service-item wow fadeInUp delay-0-2s">
+                        <i class="ri-arrow-right-up-line"></i>
+                        <h5>01</h5>
+                        <h4>Full-Stack &amp; Microservices Architecture</h4>
+                        <p>Architecting multi-tier distributed applications using React, Spring Boot, and FastAPI. Specializing in secure RESTful API design, modular service boundaries, and role-based access control workflows.</p>
+                    </div>
+                </div>
+                <!-- SINGLE SERVICE -->
+                <div class="col-lg-4 col-md-5">
+                    <div class="service-item wow fadeInUp delay-0-4s">
+                        <i class="ri-arrow-right-up-line"></i>
+                        <h5>02</h5>
+                        <h4>Data Structures &amp; Algorithms</h4>
+                        <p>Strong problem-solving foundation with 150+ LeetCode problems solved using Java. Adept in graph traversal, dynamic programming, tree manipulation, and Big-O complexity minimization.</p>
+                    </div>
+                </div>
+                <!-- SINGLE SERVICE -->
+                <div class="col-lg-4 col-md-5">
+                    <div class="service-item wow fadeInUp delay-0-6s">
+                        <i class="ri-arrow-right-up-line"></i>
+                        <h5>03</h5>
+                        <h4>Database Engineering &amp; SQL Optimization</h4>
+                        <p>Designing normalized relational schemas and tuning MySQL queries to maximize indexing efficiency, slash latency, and seamlessly manage transactional integrity across 500+ concurrent faculty users.</p>
+                    </div>
+                </div>
+                <!-- SINGLE SERVICE -->
+                <div class="col-lg-8 col-md-7">
+                    <div class="service-item wow fadeInUp delay-0-8s">
+                        <i class="ri-arrow-right-up-line"></i>
+                        <h5>04</h5>
+                        <h4>Data Quality &amp; Automated Analytics</h4>
+                        <p>Developing data evaluation pipelines in Python using Pandas and NumPy. Incorporating Pearson correlation matrices and Q-Metric scoring algorithms to rapidly detect outliers, missing values, and anomalies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- / END SERVICES DESIGN AREA -->
+
+    <!-- START FEATURED PROJECTS DESIGN AREA -->
+    <section id="projects" class="blog-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 col-lg-12">
+                    <div class="section-title wow fadeInUp delay-0-2s">
+                        <h2>Featured Projects</h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 1: University Leave Management System (LMS) -->
+            <div class="row blog-post-box align-items-center mb-50">
+                <div class="col-lg-6">
+                    <div class="blog-post-img">
+                        <img src="assets/images/blog/lms-preview.svg" alt="University Leave Management System" class="img-fluid">
+                        <div class="blog-post-category">
+                            <a href="https://github.com/spavanswaroop/Leave_Management_System" target="_blank" rel="noopener">Web Application</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="blog-post-caption">
+                        <h3>PHP • MySQL • HTML5 • CSS3 • JavaScript</h3>
+                        <h2><a class="link-decoration" href="https://github.com/spavanswaroop/Leave_Management_System" target="_blank" rel="noopener">University Leave Management System (LMS)</a></h2>
+                        <p>Developed a high-reliability, database-driven leave management platform serving over 500+ university faculty members. Engineered role-based authentication (Faculty, HOD, Dean, Admin), structured approval workflows, and optimized MySQL queries for ultra-low latency response times.</p>
+                        
+                        <div class="project-tech-pills">
+                            <span class="project-tech-pill">500+ Active Faculty</span>
+                            <span class="project-tech-pill">Role-Based Auth</span>
+                            <span class="project-tech-pill">MySQL Optimization</span>
+                            <span class="project-tech-pill">Responsive UI</span>
+                        </div>
+
+                        <div class="project-links-group">
+                            <a class="theme-btn theme-btn-two" href="https://github.com/spavanswaroop/Leave_Management_System" target="_blank" rel="noopener">
+                                VIEW ON GITHUB <i class="ri-arrow-right-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 2: DataLens -->
+            <div class="row blog-post-box align-items-center mb-50">
+                <div class="col-lg-6">
+                    <div class="blog-post-img">
+                        <img src="assets/images/blog/datalens-preview.svg" alt="DataLens Microservices" class="img-fluid">
+                        <div class="blog-post-category">
+                            <a href="https://github.com/spavanswaroop/DataLense" target="_blank" rel="noopener">Microservices &amp; Analytics</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="blog-post-caption">
+                        <h3>React • Spring Boot • FastAPI • Python • Pandas • NumPy</h3>
+                        <h2><a class="link-decoration" href="https://github.com/spavanswaroop/DataLense" target="_blank" rel="noopener">DataLens - Microservices &amp; Data Quality Platform</a></h2>
+                        <p>Built a comprehensive 3-tier microservices platform orchestrating a React user interface, Spring Boot backend services, and a Python FastAPI data processing engine. Engineered an automated data-quality scoring system using Pandas and NumPy, detecting missing values, duplicates, and statistical outliers alongside interactive Pearson correlation matrices.</p>
+
+                        <div class="project-tech-pills">
+                            <span class="project-tech-pill">Microservices Architecture</span>
+                            <span class="project-tech-pill">FastAPI &amp; Spring Boot</span>
+                            <span class="project-tech-pill">Pearson Correlation</span>
+                            <span class="project-tech-pill">Q-Metric Scoring</span>
+                        </div>
+
+                        <div class="project-links-group">
+                            <a class="theme-btn theme-btn-two" href="https://github.com/spavanswaroop/DataLense" target="_blank" rel="noopener">
+                                VIEW ON GITHUB <i class="ri-arrow-right-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 3: LeetCode Problem Solving Repository -->
+            <div class="row blog-post-box align-items-center mb-50">
+                <div class="col-lg-6">
+                    <div class="blog-post-img">
+                        <img src="assets/images/blog/leetcode-preview.svg" alt="LeetCode Problem Solving" class="img-fluid">
+                        <div class="blog-post-category">
+                            <a href="https://leetcode.com/u/IRnb0OudWo/" target="_blank" rel="noopener">Problem Solving</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="blog-post-caption">
+                        <h3>Java • Data Structures • Algorithms • Big-O Complexity</h3>
+                        <h2><a class="link-decoration" href="https://leetcode.com/u/IRnb0OudWo/" target="_blank" rel="noopener">150+ LeetCode DSA Solutions &amp; Algorithmic Mastery</a></h2>
+                        <p>Active problem solver on LeetCode with 150+ problems resolved primarily in Java. Strong command of fundamental and advanced data structures including Hash Tables, Two Pointers, Trees, Binary Search, Graphs, Dynamic Programming, and Greedy algorithms with a rigorous focus on runtime and memory optimization.</p>
+
+                        <div class="project-tech-pills">
+                            <span class="project-tech-pill">150+ Solved</span>
+                            <span class="project-tech-pill">Java OpenJDK</span>
+                            <span class="project-tech-pill">Optimal Big-O</span>
+                            <span class="project-tech-pill">Profile: IRnb0OudWo</span>
+                        </div>
+
+                        <div class="project-links-group">
+                            <a class="theme-btn theme-btn-two" href="https://leetcode.com/u/IRnb0OudWo/" target="_blank" rel="noopener">
+                                LEETCODE PROFILE <i class="ri-arrow-right-line"></i>
+                            </a>
+                            <a class="theme-btn theme-btn-secondary" href="https://github.com/spavanswaroop" target="_blank" rel="noopener">
+                                GITHUB <i class="ri-github-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 4: Developer Portfolio -->
+            <div class="row blog-post-box align-items-center">
+                <div class="col-lg-6">
+                    <div class="blog-post-img">
+                        <div style="background: linear-gradient(135deg, #111827 0%, #1f2937 100%); border-radius: 14px; border: 1px solid rgba(255,255,255,0.1); padding: 40px; text-align: center; aspect-ratio: 16/10; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                            <img src="assets/images/logo.svg" alt="Portfolio Logo" style="height: 60px; width: auto; margin-bottom: 20px; box-shadow: none; border: none;">
+                            <h3 style="color: #fff; font-size: 24px; font-family: 'Oswald', sans-serif;">Pavan Swaroop Developer Portfolio</h3>
+                            <p style="color: #94a3b8; font-size: 13px; margin-top: 10px;">Responsive • GSAP Animated • Interactive UI • SEO Optimized</p>
+                        </div>
+                        <div class="blog-post-category">
+                            <a href="https://github.com/spavanswaroop/portfolio" target="_blank" rel="noopener">Frontend &amp; UX</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="blog-post-caption">
+                        <h3>HTML5 • CSS3 • JavaScript • Bootstrap 5 • GSAP</h3>
+                        <h2><a class="link-decoration" href="https://github.com/spavanswaroop/portfolio" target="_blank" rel="noopener">Modern Interactive Personal Portfolio</a></h2>
+                        <p>An aesthetic, high-performance developer portfolio built with semantic HTML5, modern CSS variables, Bootstrap 5, Lenis smooth scrolling, and GSAP animations. Designed to highlight technical projects, academic credentials, problem-solving journey, and professional contact channels.</p>
+
+                        <div class="project-tech-pills">
+                            <span class="project-tech-pill">Responsive Design</span>
+                            <span class="project-tech-pill">GSAP &amp; Lenis</span>
+                            <span class="project-tech-pill">Dark Mode UI</span>
+                            <span class="project-tech-pill">Fast Load Speed</span>
+                        </div>
+
+                        <div class="project-links-group">
+                            <a class="theme-btn theme-btn-two" href="https://github.com/spavanswaroop/portfolio" target="_blank" rel="noopener">
+                                VIEW REPO <i class="ri-arrow-right-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- / END FEATURED PROJECTS DESIGN AREA -->
+
+    <!-- START EXPERIENCE, EDUCATION & CERTIFICATIONS DESIGN AREA -->
+    <section id="experience" class="testimonials-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 col-lg-12">
+                    <div class="section-title section-black-title wow fadeInUp delay-0-2s">
+                        <h2>Experience &amp; Certifications</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <!-- CARD 1: Internship Experience -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="testimonial-item wow fadeInUp delay-0-2s">
+                        <span class="testi-tag">Internship Experience</span>
+                        <div class="testi-des mb-15">
+                            <h5 style="color: #fff; font-size: 18px;">Technology Development Research Honors</h5>
+                            <span style="color: #38bdf8;">In-House Internship | Aug 2026 – Present</span>
+                        </div>
+                        <div class="text">
+                            Developed and debugged responsive application interfaces using HTML, CSS, JavaScript, and JSP. Validated features, eliminated UI inconsistencies, and collaborated with cross-functional peers to elevate module stability and user experience.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: B.Tech Education -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="testimonial-item wow fadeInUp delay-0-4s">
+                        <span class="testi-tag">Formal Education</span>
+                        <div class="testi-des mb-15">
+                            <h5 style="color: #fff; font-size: 18px;">B.Tech in Information Technology</h5>
+                            <span style="color: #38bdf8;">Vignan’s Foundation for Science, Technology and Research | 2023 – 2027</span>
+                        </div>
+                        <div class="text">
+                            Achieved a strong academic standing with a <strong>CGPA of 8.37</strong>. Mastered core computer science foundations including Data Structures and Algorithms, Object-Oriented Programming (Java), Database Management Systems (MySQL), and Computer Networks.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 3: Cambridge Certificate -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-item wow fadeInUp delay-0-6s">
+                        <span class="testi-tag">International Credential</span>
+                        <div class="testi-des mb-15">
+                            <h5 style="color: #fff; font-size: 17px;">Cambridge English Entry Level Certificate</h5>
+                            <span style="color: #38bdf8;">ESOL International – B1 (Score: 158)</span>
+                        </div>
+                        <div class="text">
+                            Recognized by Cambridge Assessment English for international-standard technical English communication, analytical writing, and cross-cultural collaborative aptitude.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 4: Java Programming Certification -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-item wow fadeInUp delay-0-8s">
+                        <span class="testi-tag">Technical Certification</span>
+                        <div class="testi-des mb-15">
+                            <h5 style="color: #fff; font-size: 17px;">Java Programming: Beginner to Expert</h5>
+                            <span style="color: #38bdf8;">Comprehensive Java &amp; OOP</span>
+                        </div>
+                        <div class="text">
+                            Rigorous training covering Java fundamentals, OOP design principles, collections framework, exception handling, memory management, and robust backend application practices.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 5: Leadership & Activities -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-item wow fadeInUp delay-0-9s">
+                        <span class="testi-tag">Leadership &amp; Activities</span>
+                        <div class="testi-des mb-15">
+                            <h5 style="color: #fff; font-size: 17px;">Lead – Techno Races &amp; Sports</h5>
+                            <span style="color: #38bdf8;">National-Level Fest (2026)</span>
+                        </div>
+                        <div class="text">
+                            Led end-to-end planning, team coordination, logistics, and execution of high-profile technical competitions, demonstrating proactive leadership and operational agility.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- / END EXPERIENCE, EDUCATION & CERTIFICATIONS DESIGN AREA -->
+
+    <!-- START CONTACT DESIGN AREA -->
+    <section id="contact" class="contact-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 col-lg-12">
+                    <div class="section-title section-black-title wow fadeInUp delay-0-2s">
+                        <h2>Get In Touch</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="contact-content-part wow fadeInUp delay-0-2s">
+                        <!-- Location -->
+                        <div class="single-contact wow fadeInUp" data-wow-delay=".2s">
+                            <span class="circle-btn">
+                                <i class="ri-map-pin-line"></i>
+                            </span>
+                            <h2>Location:</h2>
+                            <p>Andhra Pradesh, India</p>
+                        </div>
+                        <!-- Phone -->
+                        <div class="single-contact wow fadeInUp" data-wow-delay=".4s">
+                            <span class="circle-btn">
+                                <i class="ri-phone-line"></i>
+                            </span>
+                            <h2>Call Me:</h2>
+                            <p><a href="tel:+919347356252" style="color: inherit;">+91 9347356252</a></p>
+                        </div>
+                        <!-- Email -->
+                        <div class="single-contact wow fadeInUp" data-wow-delay=".6s">
+                            <span class="circle-btn">
+                                <i class="ri-mail-line"></i>
+                            </span>
+                            <h2>Email Me:</h2>
+                            <p><a href="mailto:spavanswaroop@gmail.com" style="color: inherit;">spavanswaroop@gmail.com</a></p>
+                        </div>
+                        <!-- Socials -->
+                        <div class="single-contact wow fadeInUp" data-wow-delay=".8s">
+                            <h2>Online Profiles</h2>
+                            <div class="about-social">
+                                <ul>
+                                    <li><a href="https://github.com/spavanswaroop" target="_blank" rel="noopener" title="GitHub"><i class="ri-github-line"></i></a></li>
+                                    <li><a href="https://leetcode.com/u/IRnb0OudWo/" target="_blank" rel="noopener" title="LeetCode"><i class="ri-code-s-slash-line"></i></a></li>
+                                    <li><a href="mailto:spavanswaroop@gmail.com" title="Email"><i class="ri-mail-line"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- START CONTACT FORM DESIGN AREA -->
+                <div class="col-lg-8">
+                    <div class="contact-form contact-form-area wow fadeInUp delay-0-4s">
+                        <form id="contactForm" class="contact-form" onsubmit="event.preventDefault(); document.getElementById('msgSuccess').style.display='block'; document.getElementById('contactForm').reset();">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="name">Your Name</label>
+                                        <input type="text" id="name" class="form-control" placeholder="John Doe" required />
+                                        <label for="name" class="for-icon"><i class="far fa-user"></i></label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="email">Email Address</label>
+                                        <input type="email" id="email" class="form-control" placeholder="john@example.com" required />
+                                        <label for="email" class="for-icon"><i class="far fa-envelope"></i></label>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label for="subject">Subject</label>
+                                        <input type="text" id="subject" class="form-control" placeholder="Project Collaboration / Opportunity" required />
+                                        <label for="subject" class="for-icon"><i class="far fa-bookmark"></i></label>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label for="message">Your Message</label>
+                                        <textarea name="message" id="message" class="form-control" rows="4" placeholder="Hi Pavan, I would love to discuss a project..." required></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="form-group mb-0">
+                                        <button type="submit" class="theme-btn">
+                                            Send Message <i class="ri-mail-line"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="col-md-12 text-center mt-20">
+                                    <div id="msgSuccess" style="display: none; padding: 15px; border-radius: 8px; background: rgba(34, 197, 94, 0.15); border: 1px solid #22c55e; color: #22c55e;">
+                                        Thank you for reaching out! Your message has been sent. I will get back to you shortly.
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <!-- / END CONTACT FORM DESIGN AREA -->
+            </div>
+        </div>
+    </section>
+    <!-- / END CONTACT DESIGN AREA -->
+
+    <!-- START FOOTER DESIGN AREA -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-top">
+                        <p>Let’s build something extraordinary together</p>
+                        <h2><a href="mailto:spavanswaroop@gmail.com">spavanswaroop@gmail.com</a></h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row align-items-center mt-30">
+                <div class="col-lg-6 col-sm-6">
+                    <p class="copy-right-text">&copy; 2026 Pavan Swaroop Sunkara. All rights reserved.</p>
+                </div>
+                <div class="col-lg-6 col-sm-6 text-sm-end">
+                    <div class="about-social" style="display: inline-block;">
+                        <ul>
+                            <li><a href="https://github.com/spavanswaroop" target="_blank" rel="noopener"><i class="ri-github-line"></i></a></li>
+                            <li><a href="https://leetcode.com/u/IRnb0OudWo/" target="_blank" rel="noopener"><i class="ri-code-s-slash-line"></i></a></li>
+                            <li><a href="mailto:spavanswaroop@gmail.com"><i class="ri-mail-line"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- / END FOOTER DESIGN AREA -->
+
+    <!-- JQUERY JS -->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <!-- BOOTSTRAP JS-->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- APPEAR JS -->
+    <script src="assets/js/appear.min.js"></script>
+    <!-- MAGNIFIC POPUP JS -->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!-- MOBILE MENU JS-->
+    <script src="assets/js/mobilemenu.js"></script>
+    <!-- GSAP AND SCROLLTRIGGER JS-->
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/lenis.js"></script>
+    <!-- SLICK JS-->
+    <script src="assets/js/slick.min.js"></script>
+    <!-- NICE SELECT JS-->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <!-- IMAGE LOADER JS-->
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <!-- ISOTOPE JS-->
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <!-- WOW ANIMATION JS-->
+    <script src="assets/js/wow.min.js"></script>
+    <!-- SCRIPT JS-->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

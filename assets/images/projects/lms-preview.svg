@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="blueG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="greenG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="purpleG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  
+  <!-- Subtle Grid -->
+  <g opacity="0.1" stroke="#94a3b8" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="160" y1="0" x2="160" y2="500"/>
+    <line x1="320" y1="0" x2="320" y2="500"/>
+    <line x1="480" y1="0" x2="480" y2="500"/>
+    <line x1="640" y1="0" x2="640" y2="500"/>
+  </g>
+
+  <!-- Browser Frame -->
+  <rect x="40" y="30" width="720" height="440" rx="16" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+  <!-- Top bar -->
+  <rect x="40" y="30" width="720" height="42" rx="16" fill="#1e293b"/>
+  <rect x="40" y="60" width="720" height="12" fill="#1e293b"/>
+  <circle cx="65" cy="51" r="5" fill="#ef4444"/>
+  <circle cx="82" cy="51" r="5" fill="#f59e0b"/>
+  <circle cx="99" cy="51" r="5" fill="#10b981"/>
+  <rect x="130" y="42" width="300" height="18" rx="6" fill="#0f172a"/>
+  <text x="145" y="55" font-family="'Poppins', sans-serif" font-size="10" fill="#64748b">https://lms.vignan.ac.in/faculty-portal</text>
+
+  <!-- Sidebar -->
+  <rect x="40" y="72" width="160" height="398" fill="#0f172a"/>
+  <text x="65" y="110" font-family="'Oswald', sans-serif" font-size="16" font-weight="bold" fill="#38bdf8">VIGNAN LMS</text>
+  <rect x="55" y="130" width="130" height="32" rx="6" fill="#1e293b"/>
+  <text x="70" y="151" font-family="'Poppins', sans-serif" font-size="12" fill="#38bdf8">Dashboard</text>
+  <text x="70" y="185" font-family="'Poppins', sans-serif" font-size="12" fill="#94a3b8">Apply Leave</text>
+  <text x="70" y="215" font-family="'Poppins', sans-serif" font-size="12" fill="#94a3b8">Leave Tracker</text>
+  <text x="70" y="245" font-family="'Poppins', sans-serif" font-size="12" fill="#94a3b8">Faculty Directory</text>
+  <text x="70" y="275" font-family="'Poppins', sans-serif" font-size="12" fill="#94a3b8">HOD Approvals</text>
+  <text x="70" y="305" font-family="'Poppins', sans-serif" font-size="12" fill="#94a3b8">MySQL Reports</text>
+
+  <!-- Main Content Area -->
+  <text x="230" y="115" font-family="'Oswald', sans-serif" font-size="20" font-weight="bold" fill="#f8fafc">Leave Management System</text>
+  <text x="230" y="135" font-family="'Poppins', sans-serif" font-size="11" fill="#94a3b8">Supporting 500+ Active Faculty with Role-Based Access Control (PHP + MySQL)</text>
+
+  <!-- Metric Cards -->
+  <rect x="230" y="155" width="150" height="75" rx="10" fill="url(#cardGrad)" stroke="#334155"/>
+  <text x="245" y="180" font-family="'Poppins', sans-serif" font-size="10" fill="#94a3b8">TOTAL FACULTY</text>
+  <text x="245" y="210" font-family="'Oswald', sans-serif" font-size="24" font-weight="bold" fill="#38bdf8">500+</text>
+
+  <rect x="395" y="155" width="150" height="75" rx="10" fill="url(#cardGrad)" stroke="#334155"/>
+  <text x="410" y="180" font-family="'Poppins', sans-serif" font-size="10" fill="#94a3b8">ACTIVE REQUESTS</text>
+  <text x="410" y="210" font-family="'Oswald', sans-serif" font-size="24" font-weight="bold" fill="#34d399">42 Approved</text>
+
+  <rect x="560" y="155" width="170" height="75" rx="10" fill="url(#cardGrad)" stroke="#334155"/>
+  <text x="575" y="180" font-family="'Poppins', sans-serif" font-size="10" fill="#94a3b8">QUERY EFFICIENCY</text>
+  <text x="575" y="210" font-family="'Oswald', sans-serif" font-size="24" font-weight="bold" fill="#f59e0b">&lt; 15ms Latency</text>
+
+  <!-- Table Card -->
+  <rect x="230" y="245" width="500" height="205" rx="10" fill="#0f172a" stroke="#334155"/>
+  <text x="250" y="275" font-family="'Poppins', sans-serif" font-size="12" font-weight="bold" fill="#e2e8f0">Recent Approval Requests</text>
+  
+  <rect x="245" y="290" width="470" height="26" rx="4" fill="#1e293b"/>
+  <text x="255" y="307" font-family="'Poppins', sans-serif" font-size="10" font-weight="bold" fill="#94a3b8">FACULTY ID</text>
+  <text x="350" y="307" font-family="'Poppins', sans-serif" font-size="10" font-weight="bold" fill="#94a3b8">TYPE</text>
+  <text x="450" y="307" font-family="'Poppins', sans-serif" font-size="10" font-weight="bold" fill="#94a3b8">DAYS</text>
+  <text x="540" y="307" font-family="'Poppins', sans-serif" font-size="10" font-weight="bold" fill="#94a3b8">STATUS</text>
+
+  <!-- Row 1 -->
+  <text x="255" y="337" font-family="'Poppins', sans-serif" font-size="10" fill="#cbd5e1">FAC-IT-1082</text>
+  <text x="350" y="337" font-family="'Poppins', sans-serif" font-size="10" fill="#cbd5e1">Casual Leave</text>
+  <text x="450" y="337" font-family="'Poppins', sans-serif" font-size="10" fill="#cbd5e1">2 Days</text>
+  <rect x="535" y="324" width="75" height="18" rx="9" fill="#065f46"/>
+  <text x="550" y="337" font-family="'Poppins', sans-serif" font-size="9" font-weight="bold" fill="#34d399">APPROVED</text>
+
+  <!-- Row 2 -->
+  <text x="255" y="372" font-family="'Poppins', sans-serif" font-size="10" fill="#cbd5e1">FAC-CS-0941</text>
+  <text x="350" y="372" font-family="'Poppins', sans-serif" font-size="10" fill="#cbd5e1">Academic Leave</text>
+  <text x="450" y="372" font-family="'Poppins', sans-serif" font-size="10" fill="#cbd5e1">5 Days</text>
+  <rect x="535" y="359" width="75" height="18" rx="9" fill="#065f46"/>
+  <text x="550" y="372" font-family="'Poppins', sans-serif" font-size="9" font-weight="bold" fill="#34d399">APPROVED</text>
+
+  <!-- Row 3 -->
+  <text x="255" y="407" font-family="'Poppins', sans-serif" font-size="10" fill="#cbd5e1">FAC-EC-1215</text>
+  <text x="350" y="407" font-family="'Poppins', sans-serif" font-size="10" fill="#cbd5e1">Medical Leave</text>
+  <text x="450" y="407" font-family="'Poppins', sans-serif" font-size="10" fill="#cbd5e1">3 Days</text>
+  <rect x="535" y="394" width="75" height="18" rx="9" fill="#854d0e"/>
+  <text x="553" y="407" font-family="'Poppins', sans-serif" font-size="9" font-weight="bold" fill="#fbbf24">PENDING</text>
+
+  <!-- Badges footer -->
+  <rect x="250" y="425" width="55" height="16" rx="4" fill="#38bdf8" opacity="0.15"/>
+  <text x="260" y="437" font-family="'Poppins', sans-serif" font-size="9" fill="#38bdf8">PHP 8.2</text>
+  <rect x="312" y="425" width="60" height="16" rx="4" fill="#38bdf8" opacity="0.15"/>
+  <text x="322" y="437" font-family="'Poppins', sans-serif" font-size="9" fill="#38bdf8">MySQL</text>
+  <rect x="380" y="425" width="70" height="16" rx="4" fill="#38bdf8" opacity="0.15"/>
+  <text x="390" y="437" font-family="'Poppins', sans-serif" font-size="9" fill="#38bdf8">Responsive UI</text>
+</svg>

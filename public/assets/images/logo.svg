@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#a0a5aa"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="10" width="40" height="40" rx="10" fill="#141416" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+  <text x="22" y="37" font-family="'Oswald', sans-serif" font-weight="700" font-size="20" fill="url(#accentGrad)" text-anchor="middle">PS</text>
+  <text x="52" y="36" font-family="'Oswald', sans-serif" font-weight="600" font-size="22" fill="#ffffff" letter-spacing="1.5">PAVAN<tspan fill="#38bdf8">.</tspan></text>
+</svg>
